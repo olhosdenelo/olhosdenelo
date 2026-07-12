@@ -1,16 +1,21 @@
-Hi, my name is Nelson Ferrão. I'm a programmer, derivatives trader and writer.
+# Hi, I'm Nelson Xavier 👋
 
-<!--
-**ambiflextrous/ambiflextrous** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Technician · Automation & Web Developer
 
-Here are some ideas to get you started:
+Currently supporting UNICEF's Beneficiary Information System (SIB/e-INAS) 
+at Instituto Nacional de Acção Social, Cabo Delgado — registrations and 
+payments across 5 districts. Background in industrial automation (Vale 
+Mozambique) and web development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+- 🔧 [Project 1] — one-line description
+- 📊 [Project 2] — one-line description
+- ✍️ [Project 3] — one-line description
+
+## Skills
+`Python` `R` `JavaScript` `ReactJS` `MySQL` `MongoDB` 
+`REST/GraphQL APIs` `Git/GitHub` `Linux` `PowerBI`
+
+## Find me
+- 💼 CV: [[link](https://drive.google.com/file/d/1J6qvaC-SUiu-ZzHkmPmQVDq3NDAlZMsf/view?usp=sharing)]
+- ✉️ nelsonxaviermail@gmail.com
