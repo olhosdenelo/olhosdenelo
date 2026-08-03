@@ -2,7 +2,7 @@
 
 IT Technician · Automation & Web Developer
 
-Currently supporting UNICEF's Beneficiary Information System (SIB/e-INAS) 
+Currently supporting Beneficiary Information System (SIB/e-INAS) 
 at Instituto Nacional de Acção Social, Cabo Delgado — registrations and 
 payments across 5 districts. Background in industrial automation (Vale 
 Mozambique) and web development.
