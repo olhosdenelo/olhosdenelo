@@ -1,21 +1,23 @@
-# Olá, sou o Nelson Xavier
+**English** · [Português](README.pt.md)
 
-Sistemas de Informação · Automação · Engenharia de Agentes de IA
+# Hi, I'm Nelson Xavier
 
-Baseado em Pemba, Cabo Delgado (Moçambique). Desenvolvo ferramentas guiadas por especificação (*spec-driven*), automações operacionais e utilitários locais em Python, JavaScript e ambientes Linux/Windows — com foco em sistemas de informação de protecção social (SIB / e-INAS) e fluxos seguros para agentes de IA.
+Information Systems · Automation · AI Agent Engineering
 
-## Projectos em destaque
+Based in Pemba, Cabo Delgado (Mozambique). I build spec-driven tools, operational automations, and local-first utilities in Python, JavaScript, and Linux/Windows environments — with a focus on social protection information systems (SIB / e-INAS) and reliable workflows for AI agents.
 
-- **[sib-spec](https://github.com/olhosdenelo/sib-spec)** — Especificação executável, validador e cliente Python único para interacção segura de agentes de IA com a API do SIB (zero dependências externas)
-- **[the-algorithm-skill](https://github.com/olhosdenelo/the-algorithm-skill)** — Skill para agentes de IA que aplica os 5 passos de *The Algorithm* (questionar requisitos, eliminar, simplificar, acelerar, automatizar) por entrevista estruturada
-- **[edm-alert](https://github.com/olhosdenelo/edm-alert)** — Vigilante local agendado para cortes de energia da EDM em Cabo Delgado, combinando o site oficial e pesquisa Google News RSS
-- **[windows-update-guard](https://github.com/olhosdenelo/windows-update-guard)** — Watchdog para Windows que controla serviços de actualização mantendo as assinaturas do Defender actualizadas
+## Featured Work
 
-## Tecnologias
+- **[sib-spec](https://github.com/olhosdenelo/sib-spec)** — Executable specification, validator, and single Python client for safe AI-agent interaction with the SIB API (zero external dependencies)
+- **[the-algorithm-skill](https://github.com/olhosdenelo/the-algorithm-skill)** — AI agent skill applying the 5 steps of *The Algorithm* (question, delete, simplify, accelerate, automate) through structured interviews
+- **[edm-alert](https://github.com/olhosdenelo/edm-alert)** — Local scheduled watchdog monitoring EDM power cuts in Cabo Delgado via official schedules and Google News RSS
+- **[windows-update-guard](https://github.com/olhosdenelo/windows-update-guard)** — Windows service watchdog to control update services while keeping Defender signatures current
 
-`Python` · `JavaScript` · `SQL / SQLite` · `REST APIs` · `Linux` · `Windows` · `Git / GitHub` · `Fluxos Spec-Driven com IA`
+## Stack
 
-## Contacto
+`Python` · `JavaScript` · `SQL / SQLite` · `REST APIs` · `Linux` · `Windows` · `Git / GitHub` · `Spec-Driven AI Workflows`
+
+## Contact
 
 - LinkedIn: [linkedin.com/in/nelxavier](https://www.linkedin.com/in/nelxavier/)
 - Email: nelsonxaviermail@gmail.com
