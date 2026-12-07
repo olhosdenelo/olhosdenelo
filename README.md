@@ -9,7 +9,6 @@ Based in Pemba, Cabo Delgado (Mozambique). I build spec-driven tools, operationa
 ## Featured Work
 
 - **[sib-spec](https://github.com/olhosdenelo/sib-spec)** — Executable specification, validator, and single Python client for safe AI-agent interaction with the SIB API (zero external dependencies)
-- **[the-algorithm-skill](https://github.com/olhosdenelo/the-algorithm-skill)** — AI agent skill applying the 5 steps of *The Algorithm* (question, delete, simplify, accelerate, automate) through structured interviews
 - **[edm-alert](https://github.com/olhosdenelo/edm-alert)** — Local scheduled watchdog monitoring EDM power cuts in Cabo Delgado via official schedules and Google News RSS
 - **[windows-update-guard](https://github.com/olhosdenelo/windows-update-guard)** — Windows service watchdog to control update services while keeping Defender signatures current
 

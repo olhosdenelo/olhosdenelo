@@ -9,7 +9,6 @@ Baseado em Pemba, Cabo Delgado (Moçambique). Desenvolvo ferramentas guiadas por
 ## Projectos em destaque
 
 - **[sib-spec](https://github.com/olhosdenelo/sib-spec)** — Especificação executável, validador e cliente Python único para interacção segura de agentes de IA com a API do SIB (zero dependências externas)
-- **[the-algorithm-skill](https://github.com/olhosdenelo/the-algorithm-skill)** — Skill para agentes de IA que aplica os 5 passos de *The Algorithm* (questionar requisitos, eliminar, simplificar, acelerar, automatizar) por entrevista estruturada
 - **[edm-alert](https://github.com/olhosdenelo/edm-alert)** — Vigilante local agendado para cortes de energia da EDM em Cabo Delgado, combinando o site oficial e pesquisa Google News RSS
 - **[windows-update-guard](https://github.com/olhosdenelo/windows-update-guard)** — Watchdog para Windows que controla serviços de actualização mantendo as assinaturas do Defender actualizadas
 
