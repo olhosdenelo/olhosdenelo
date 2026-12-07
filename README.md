@@ -1,21 +1,21 @@
-# Hi, I'm Nelson Xavier 👋
+# Olá, sou o Nelson Xavier
 
-IT Technician · Automation & Web Developer
+Sistemas de Informação · Automação · Engenharia de Agentes de IA
 
-Currently supporting Beneficiary Information System (SIB/e-INAS) 
-at Instituto Nacional de Acção Social, Cabo Delgado — registrations and 
-payments across 5 districts. Background in industrial automation (Vale 
-Mozambique) and web development.
+Baseado em Pemba, Cabo Delgado (Moçambique). Desenvolvo ferramentas guiadas por especificação (*spec-driven*), automações operacionais e utilitários locais em Python, JavaScript e ambientes Linux/Windows — com foco em sistemas de informação de protecção social (SIB / e-INAS) e fluxos seguros para agentes de IA.
 
-## What I work on
-- 🔧 [einas_beneficiary_matcher](https://github.com/ambiflextrous/einas_beneficiary_matcher) — Browser bookmarklet that automates beneficiary allocation in e-INAS/SISTAFE by matching an Excel ID list against the on-screen list and auto-ticking matches
-- 📊 [edm-alert](https://github.com/ambiflextrous/edm-alert) — Automated email alerts for EDM scheduled power cuts in Cabo Delgado, running on GitHub Actions
-- 🎯 [pontoipsilon](https://github.com/ambiflextrous/pontoipsilon) — Solo training protocol for real-world social interaction: 11 timed conversation and social drills
+## Projectos em destaque
 
-## Skills
-`Python` `R` `JavaScript` `ReactJS` `MySQL` `MongoDB` 
-`REST/GraphQL APIs` `Git/GitHub` `Linux` `PowerBI`
+- **[sib-spec](https://github.com/olhosdenelo/sib-spec)** — Especificação executável, validador e cliente Python único para interacção segura de agentes de IA com a API do SIB (zero dependências externas)
+- **[the-algorithm-skill](https://github.com/olhosdenelo/the-algorithm-skill)** — Skill para agentes de IA que aplica os 5 passos de *The Algorithm* (questionar requisitos, eliminar, simplificar, acelerar, automatizar) por entrevista estruturada
+- **[edm-alert](https://github.com/olhosdenelo/edm-alert)** — Vigilante local agendado para cortes de energia da EDM em Cabo Delgado, combinando o site oficial e pesquisa Google News RSS
+- **[windows-update-guard](https://github.com/olhosdenelo/windows-update-guard)** — Watchdog para Windows que controla serviços de actualização mantendo as assinaturas do Defender actualizadas
 
-## Find me
-- 💼 CV: [link](https://drive.google.com/file/d/1J6qvaC-SUiu-ZzHkmPmQVDq3NDAlZMsf/view?usp=sharing)
-- ✉️ nelsonxaviermail@gmail.com
+## Tecnologias
+
+`Python` · `JavaScript` · `SQL / SQLite` · `REST APIs` · `Linux` · `Windows` · `Git / GitHub` · `Fluxos Spec-Driven com IA`
+
+## Contacto
+
+- LinkedIn: [linkedin.com/in/nelxavier](https://www.linkedin.com/in/nelxavier/)
+- Email: nelsonxaviermail@gmail.com
