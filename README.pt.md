@@ -1,20 +1,19 @@
-[English](README.md) · **Português**
+[English](README.md) | Português
 
-# Olá, sou o Nelson Xavier
+# Nelson Xavier
 
-Sistemas de Informação · Automação · Engenharia de Agentes de IA
+Trabalho com sistemas de informação e automação em Pemba, Cabo Delgado, Moçambique. Escrevo ferramentas em Python e JavaScript para Linux e Windows, sobretudo para sistemas de protecção social como o SIB e o e-INAS.
 
-Baseado em Pemba, Cabo Delgado (Moçambique). Desenvolvo ferramentas guiadas por especificação (*spec-driven*), automações operacionais e utilitários locais em Python, JavaScript e ambientes Linux/Windows — com foco em sistemas de informação de protecção social (SIB / e-INAS) e fluxos seguros para agentes de IA.
+## Projectos
 
-## Projectos em destaque
+- [sib-spec](https://github.com/olhosdenelo/sib-spec). Especificação, validador e cliente Python para a API do SIB. Impõe separação de perfis, bloqueia rotas de supervisão e pára em erros HTTP, sem dependências externas.
+- [limpa-pen](https://github.com/olhosdenelo/limpa-pen). Ferramenta e vigia em PowerShell que remove malware de atalhos em pens USB no Windows.
+- [edm-alert](https://github.com/olhosdenelo/edm-alert). Script Python agendado que verifica avisos de cortes de energia da EDM e feeds RSS para Cabo Delgado e envia alertas por email.
+- [windows-update-guard](https://github.com/olhosdenelo/windows-update-guard). Script PowerShell que controla os serviços do Windows Update mantendo as assinaturas do Defender actualizadas.
 
-- **[sib-spec](https://github.com/olhosdenelo/sib-spec)** — Especificação executável, validador e cliente Python único para interacção segura de agentes de IA com a API do SIB (zero dependências externas)
-- **[edm-alert](https://github.com/olhosdenelo/edm-alert)** — Vigilante local agendado para cortes de energia da EDM em Cabo Delgado, combinando o site oficial e pesquisa Google News RSS
-- **[windows-update-guard](https://github.com/olhosdenelo/windows-update-guard)** — Watchdog para Windows que controla serviços de actualização mantendo as assinaturas do Defender actualizadas
+## Ferramentas que uso
 
-## Tecnologias
-
-`Python` · `JavaScript` · `SQL / SQLite` · `REST APIs` · `Linux` · `Windows` · `Git / GitHub` · `Fluxos Spec-Driven com IA`
+Python, JavaScript, TypeScript, PowerShell, SQLite, APIs REST, Linux, Windows e Git.
 
 ## Contacto
 

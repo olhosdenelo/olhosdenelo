@@ -1,20 +1,19 @@
-**English** · [Português](README.pt.md)
+English | [Português](README.pt.md)
 
-# Hi, I'm Nelson Xavier
+# Nelson Xavier
 
-Information Systems · Automation · AI Agent Engineering
+I work with information systems and operational automation in Pemba, Cabo Delgado, Mozambique. I write Python and JavaScript tools for Linux and Windows machines, mostly for social protection systems like SIB and e-INAS.
 
-Based in Pemba, Cabo Delgado (Mozambique). I build spec-driven tools, operational automations, and local-first utilities in Python, JavaScript, and Linux/Windows environments — with a focus on social protection information systems (SIB / e-INAS) and reliable workflows for AI agents.
+## Projects
 
-## Featured Work
+- [sib-spec](https://github.com/olhosdenelo/sib-spec). Spec file, validator, and Python client for the SIB API. It enforces role separation, blocks supervisor routes, and stops on HTTP errors with no external dependencies.
+- [limpa-pen](https://github.com/olhosdenelo/limpa-pen). PowerShell tool and background guard that removes USB shortcut malware on Windows.
+- [edm-alert](https://github.com/olhosdenelo/edm-alert). Scheduled Python script that checks EDM power cut notices and RSS feeds for Cabo Delgado and sends email alerts.
+- [windows-update-guard](https://github.com/olhosdenelo/windows-update-guard). PowerShell script that controls Windows Update services while keeping Defender signatures current.
 
-- **[sib-spec](https://github.com/olhosdenelo/sib-spec)** — Executable specification, validator, and single Python client for safe AI-agent interaction with the SIB API (zero external dependencies)
-- **[edm-alert](https://github.com/olhosdenelo/edm-alert)** — Local scheduled watchdog monitoring EDM power cuts in Cabo Delgado via official schedules and Google News RSS
-- **[windows-update-guard](https://github.com/olhosdenelo/windows-update-guard)** — Windows service watchdog to control update services while keeping Defender signatures current
+## Tools I use
 
-## Stack
-
-`Python` · `JavaScript` · `SQL / SQLite` · `REST APIs` · `Linux` · `Windows` · `Git / GitHub` · `Spec-Driven AI Workflows`
+Python, JavaScript, TypeScript, PowerShell, SQLite, REST APIs, Linux, Windows, and Git.
 
 ## Contact
 
